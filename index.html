@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Cookie Lab — Careful... You Might Get Addicted</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="navbar">
+    <div class="nav-logo">COOKIE LAB</div>
+    <nav class="nav-links">
+      <a href="#signature">Signature</a>
+      <a href="#therapeutic">Therapeutic</a>
+      <a href="#build">Build Your Own</a>
+      <a href="#about">About Us</a>
+    </nav>
+    <div class="nav-cart"><i class="fa-solid fa-bag-shopping"></i></div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">✦ Premium · Playful · Personalized ✦</p>
+      <h1 class="hero-title">The Cookie<br>Lab</h1>
+      <p class="hero-tagline">Careful... You Might Get Addicted</p>
+      <div class="hero-buttons">
+        <a href="#signature" class="btn btn-cream">Signature</a>
+        <a href="#build" class="btn btn-outline">Build Your Own</a>
+        <a href="#therapeutic" class="btn btn-cream">Therapeutic</a>
+      </div>
+    </div>
+    <div class="hero-stars">
+      <span class="star s1">✦</span>
+      <span class="star s2">✦</span>
+      <span class="star s3">✦</span>
+      <span class="star s4">✦</span>
+    </div>
+    <!-- Pink wavy line decoration -->
+    <svg class="wave-deco" viewBox="0 0 1200 120" preserveAspectRatio="none">
+      <path d="M0,60 C200,120 400,0 600,60 C800,120 1000,0 1200,60" stroke="#f4bdd4" stroke-width="3" fill="none"/>
+    </svg>
+  </section>
+
+  <!-- SIGNATURE COOKIES -->
+  <section class="category-section" id="signature">
+    <div class="section-header">
+      <h2 class="section-title">Signature</h2>
+      <p class="section-sub">Chef-curated premium cookies — perfected flavors and textures for the ultimate treat.</p>
+    </div>
+    <div class="category-card cream-card">
+      <div class="card-text">
+        <p class="card-desc">Indulge in our chef-curated premium cookies, with perfected flavors and textures for the ultimate treat.</p>
+        <a href="#" class="btn btn-dark">EXPLORE</a>
+      </div>
+      <div class="card-img-wrap">
+        <img src="images/signature.jpg" alt="Signature Cookie" class="card-img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- THERAPEUTIC COOKIES -->
+  <section class="category-section alt-bg" id="therapeutic">
+    <div class="section-header">
+      <h2 class="section-title">Therapeutic</h2>
+      <p class="section-sub">A cookie for every mood — relaxing, energizing, or comforting, made to boost your day.</p>
+    </div>
+    <div class="category-card pink-card reversed">
+      <div class="card-text">
+        <p class="card-desc">A cookie for every mood: relaxing, energizing, or comforting — made to boost your day.</p>
+        <a href="#" class="btn btn-dark">SHOP THERAPEUTIC</a>
+      </div>
+      <div class="card-img-wrap">
+        <img src="images/therapeutic.jpg" alt="Therapeutic Cookie" class="card-img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- BUILD YOUR OWN COOKIE -->
+  <section class="build-section" id="build">
+    <div class="build-header">
+      <h2 class="section-title">Build&#8209;Your&#8209;Own Cookie</h2>
+      <p class="section-sub">Get creative! Choose your dough, fillings, and toppings to craft the cookie of your dreams.</p>
+    </div>
+
+    <!-- INTRO CARD -->
+    <div class="category-card cream-card build-intro-card">
+      <div class="card-text">
+        <p class="build-intro-label">✦ Your Cookie, Your Rules</p>
+        <h3 class="build-intro-title">Build Your Own Cookie</h3>
+        <p class="card-desc">No two cookies are the same — and yours shouldn't be either. Pick your base, choose your topping, and fill it with your favourite flavour. Three simple steps to your dream cookie.</p>
+        <a href="#step1" class="btn btn-dark">START BUILDING</a>
+      </div>
+      <div class="card-img-wrap">
+        <img src="images/build your own cookie.jpg" alt="Build Your Own Cookie" class="card-img" />
+      </div>
+    </div>
+
+    <!-- STEP 1: BASE -->
+    <div class="build-step" id="step1">
+      <h3 class="step-title"><span class="step-num">Step 1</span> Choose the Base</h3>
+      <div class="ingredient-grid">
+        <div class="ingredient-card" onclick="toggleSelect(this)">
+          <img src="images/base claasic.jpg" alt="Classic" class="ingredient-img" />
+          <p>Classic</p>
+        </div>
+        <div class="ingredient-card" onclick="toggleSelect(this)">
+          <img src="images/base matcha.jpg" alt="Matcha" class="ingredient-img" />
+          <p>Matcha</p>
+        </div>
+        <div class="ingredient-card" onclick="toggleSelect(this)">
+          <img src="images/base red velvet.jpg" alt="Red Velvet" class="ingredient-img" />
+          <p>Red Velvet</p>
+        </div>
+        <div class="ingredient-card" onclick="toggleSelect(this)">
+          <img src="images/base chocolate.jpg" alt="Chocolate" class="ingredient-img" />
+          <p>Chocolate</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 2: TOPPING -->
+    <div class="build-step">
+      <h3 class="step-title"><span class="step-num">Step 2</span> Choose the Topping</h3>
+      <div class="ingredient-grid">
+        <div class="ingredient-card" onclick="toggleSelect(this)">
+          <img src="images/top chocolate chips.jpg" alt="Choco Chips" class="ingredient-img" />
+          <p>Choco Chips</p>
+        </div>
+        <div class="ingredient-card" onclick="toggleSelect(this)">
+          <img src="images/top oreo.jpg" alt="Oreo" class="ingredient-img" />
+          <p>Oreo</p>
+        </div>
+        <div class="ingredient-card" onclick="toggleSelect(this)">
+          <img src="images/top spinkles.jpg" alt="Sprinkles" class="ingredient-img" />
+          <p>Sprinkles</p>
+        </div>
+        <div class="ingredient-card" onclick="toggleSelect(this)">
+          <img src="images/top almonds.jpg" alt="Almonds" class="ingredient-img" />
+          <p>Almonds</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 3: FILLING -->
+    <div class="build-step">
+      <h3 class="step-title"><span class="step-num">Step 3</span> Choose the Filling</h3>
+      <div class="ingredient-grid">
+        <div class="ingredient-card" onclick="toggleSelect(this)">
+          <img src="images/fill caramel.jpg" alt="Caramel" class="ingredient-img" />
+          <p>Caramel</p>
+        </div>
+        <div class="ingredient-card" onclick="toggleSelect(this)">
+          <img src="images/fill chocolate.jpg" alt="Chocolate" class="ingredient-img" />
+          <p>Chocolate</p>
+        </div>
+        <div class="ingredient-card" onclick="toggleSelect(this)">
+          <img src="images/fill pistachio.jpg" alt="Pistachio" class="ingredient-img" />
+          <p>Pistachio</p>
+        </div>
+        <div class="ingredient-card" onclick="toggleSelect(this)">
+          <img src="images/fill peanut butter.jpg" alt="Peanut Butter" class="ingredient-img" />
+          <p>Peanut Butter</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="build-cta">
+      <button class="btn btn-dark btn-lg" onclick="orderCookie()">🍪 ORDER MY COOKIE</button>
+      <p id="order-msg" class="order-msg"></p>
+    </div>
+  </section>
+
+  <!-- ABOUT US -->
+  <section class="about-section" id="about">
+    <div class="about-content">
+      <p class="about-eyebrow">✦ Our Story ✦</p>
+      <h2 class="about-title">About Us</h2>
+      <p class="about-text">
+        Create your perfect cookie with flavors, fillings, and toppings. Every bite — from mood-boosting to premium — is fun and delicious. The Cookie Lab combines fun, interactivity, and quality in every bite. We aim to make baking and indulgence exciting, engaging, and accessible for everyone, from teens to adults.
+      </p>
+      <a href="#hero" class="btn btn-cream">Learn more ↑</a>
+    </div>
+    <div class="about-stars">
+      <span class="star s1">✦</span>
+      <span class="star s3">✦</span>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <p class="footer-col-title">Company</p>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#signature">Our Cookies</a></li>
+          <li><a href="#build">Build Your Own</a></li>
+        </ul>
+      </div>
+      <div class="footer-center">
+        <p class="footer-brand">COOKIE LAB</p>
+        <p class="footer-tag">Careful... You Might Get Addicted</p>
+        <div class="footer-socials">
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <p class="footer-col-title">Get Involved</p>
+        <ul>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Partnerships</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-copy">© 2025 The Cookie Lab · All rights reserved</p>
+  </footer>
+
+  <script>
+    function toggleSelect(el) {
+      // Only one selection per grid
+      const grid = el.closest('.ingredient-grid');
+      grid.querySelectorAll('.ingredient-card').forEach(c => c.classList.remove('selected'));
+      el.classList.add('selected');
+    }
+
+    function orderCookie() {
+      const steps = document.querySelectorAll('.build-step');
+      let base = '', topping = '', filling = '';
+      const grids = document.querySelectorAll('.ingredient-grid');
+      const sel = Array.from(grids).map(g => {
+        const s = g.querySelector('.selected');
+        return s ? s.querySelector('p').textContent : null;
+      });
+      const msg = document.getElementById('order-msg');
+      if (sel.includes(null)) {
+        msg.textContent = '⚠️ Please choose a base, topping, and filling first!';
+        msg.style.color = '#8b2a2a';
+      } else {
+        msg.textContent = `🎉 Your cookie: ${sel[0]} base · ${sel[1]} topping · ${sel[2]} filling — Order placed!`;
+        msg.style.color = '#5a2a0a';
+      }
+    }
+  </script>
+
+</body>
+</html>
